@@ -8,16 +8,6 @@ const Sex = ["Male", "Female"];
 const Month = ["01", "02", "03", "04", "05", "06", "07", "08", "09", "10", "11", "12"];
 const c_Date = ["01", "02", "03", "04", "05", "06", "07", "08", "09", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25", "26", "27", "28", "29", "30", "31"];
 const Year = ["1900"];
-const BRANDS = ["TechNova", "Apple", "Samsung", "OnePlus"];
-const CATEGORIES = {
-    Electronics: ["Mobile Phones", "Laptops", "Accessories"],
-    Appliances: ["Kitchen", "Home"],
-};
-const DELIVERY_OPTIONS = [
-    "1-2 Business Days",
-    "2-4 Business Days",
-    "5-7 Business Days",
-];
 
 export default function CreateProduct() {
     const navigate = useNavigate();
