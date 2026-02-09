@@ -21,7 +21,7 @@ export default function Login() {
 
     const handleLogin = (e) => {
         e.preventDefault();
-        if (email === "admin@gmail.com" && password === "admin123") {
+        if (email === "hradmin@gmail.com" && password === "admin123") {
             login({ email, role: "admin" });
              navigate("/admin", { replace: true });
         }
@@ -63,12 +63,12 @@ export default function Login() {
                 </button>
             </form>
 
-            <p>
+            {/*<p>
                 Don't have an account?
                 <button onClick={() => navigate("/register")} className="text-blue-600 hover:underline">
                     Register here
                 </button>
-            </p>
+            </p>*/}
         </div>
     );
 }
