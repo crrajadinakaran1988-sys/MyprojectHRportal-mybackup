@@ -41,7 +41,7 @@
       "price": 0,
       "discountPercentage": 0,
       "stock": 0,
-      "description": "Testing employee details",
+      "description": "Testing FName employee details",
       "highlights": [
         ""
       ],
@@ -62,7 +62,7 @@
       "rating": 0,
       "reviewCount": 0,
       "createdAt": "2026-02-05T07:11:44.347Z",
-      "updatedAt": "2026-02-05T07:12:20.968Z"
+      "updatedAt": "2026-02-10T00:53:12.466Z"
     },
     {
       "id": "e9d6",
